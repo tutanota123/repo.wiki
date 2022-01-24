@@ -1,1 +1,1 @@
-20percent
+45percent
